@@ -11,21 +11,24 @@ for the ParaEsti, EMd, and EDGB analyses.
 
 Each project retains its `analysis/`, `models/`, `numerics/`, and `utils/`
 modules. The top-level Python scripts in each project are the analysis drivers.
-Run them from the project directory so their existing imports work. For example:
+Run each script from its project directory so its imports work. To start the
+ParaEsti parameter sweep, run the following commands.
 
 ```bash
 cd ParaEsti
 python run.py
 ```
 
-The numerical routines use geometrized units with `G = c = M = 1`. Analysis
-drivers create HDF5 result files in the current working directory. Result data,
-plots, interpreter caches, archived experiments, and HPC-specific test scripts
-are not included.
+The numerical routines use geometrized units with `G = c = M = 1`. Model
+runners generally create HDF5 result files in the current working directory.
+The ParaEsti validation checks create timestamped results under
+`ParaEsti/results/`. Result data, plots, interpreter caches, archived
+experiments, and HPC-specific test scripts are not included. The unreferenced
+`spin06` text tables from the source folders are also omitted.
 
 ## Setup
 
-Install the dependencies with:
+Install the dependencies from the repository root.
 
 ```bash
 python -m pip install -r requirements.txt
@@ -36,8 +39,7 @@ through 3.13 were used in the source environments.
 
 ## Timing validation
 
-From the `ParaEsti/` directory, run the following scripts to reproduce the
-orbit-invariant and timing-residual checks:
+Run the orbit-invariant and timing-residual checks from `ParaEsti/`.
 
 ```bash
 python check_invariant_drift.py

@@ -11,3 +11,4 @@ __pycache__/
 *.out
 *.err
 .ipynb_checkpoints/
+/ParaEsti/results/
