@@ -1,11 +1,11 @@
-# Paper Analysis Code
+# RZ Timing Model Code
 
 This repository contains the essential parameter-estimation and timing code
-for the ParaEsti, EMd, and EDGB analyses.
+for the generic RZ, EMd, and EDGB analyses.
 
 ## Projects
 
-- `ParaEsti/` contains parameter-estimation sweeps and timing-accuracy checks.
+- `ParaEsti/` contains parameter-estimation sweeps and timing-accuracy checks base on generic RZ.
 - `EMd/` contains the EMd model estimation and scan scripts.
 - `edgb/` contains the EDGB model estimation and scan scripts.
 
@@ -34,8 +34,7 @@ Install the dependencies from the repository root.
 python -m pip install -r requirements.txt
 ```
 
-The source folders did not record exact dependency versions. Python 3.11
-through 3.13 were used in the source environments.
+Python 3.11 were used in the source environments.
 
 ## Timing validation
 
@@ -46,5 +45,3 @@ python check_invariant_drift.py
 python check_timing_residuals.py
 ```
 
-The EDGB folder contained an unfinished shooting-method prototype with invalid
-Python syntax and no callers. That prototype is omitted.
