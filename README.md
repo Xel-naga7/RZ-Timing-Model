@@ -33,6 +33,10 @@ In `ParaEsti/`, the main timing implementation is in
 transformations are in `numerics/`, and the RZ parameter containers are in
 `utils/params.py`.
 
+Numerical null-geodesic light propagation and finite-observer delay checks are
+included under `ParaEsti/numerics/` and `ParaEsti/validation/`. The validation
+README documents the comparison workflow and reference checks.
+
 ## Setup
 
 Install the dependencies from the repository root:
@@ -73,6 +77,9 @@ cd ParaEsti
 python check_invariant_drift.py
 python check_timing_residuals.py
 ```
+
+Numerical light-propagation validation commands are documented in
+`ParaEsti/validation/README.md`.
 
 Generated data, plots, interpreter caches, archived experiments, and
 HPC-specific test scripts are excluded from the repository. The unreferenced
