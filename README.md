@@ -53,8 +53,6 @@ Install the dependencies from the repository root:
 python -m pip install -r requirements.txt
 ```
 
-The source folders did not record exact dependency versions. Python 3.11
-through 3.13 were used in the source environments.
 
 ## Running the code
 
@@ -92,8 +90,3 @@ Numerical light-propagation validation commands are documented in
 Generated data, plots, interpreter caches, archived experiments, and
 HPC-specific test scripts are excluded from the repository. The unreferenced
 `spin06` text tables from the source folders are also omitted.
-
-## Scope note
-
-The source EDGB folder contained an unfinished shooting-method prototype with
-invalid Python syntax and no callers. It is not included in this curated copy.
