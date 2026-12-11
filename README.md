@@ -28,9 +28,10 @@ orbital, timing, and RZ-metric parameters.
 - Each project keeps its `analysis/`, `models/`, `numerics/`, and `utils/`
   modules together so it can be run independently.
 
-The main timing implementation is in `models/axis_timing.py` and
-`models/sph_timing.py`. Their orbital and coordinate transformations are in
-`numerics/`, and the RZ parameter containers are in `utils/params.py`.
+In `ParaEsti/`, the main timing implementation is in
+`models/axis_timing.py` and `models/sph_timing.py`. Their orbital and coordinate
+transformations are in `numerics/`, and the RZ parameter containers are in
+`utils/params.py`.
 
 ## Setup
 
