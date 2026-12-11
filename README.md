@@ -33,9 +33,17 @@ In `ParaEsti/`, the main timing implementation is in
 transformations are in `numerics/`, and the RZ parameter containers are in
 `utils/params.py`.
 
+## Null-geodesic validation
+
 Numerical null-geodesic light propagation and finite-observer delay checks are
-included under `ParaEsti/numerics/` and `ParaEsti/validation/`. The validation
-README documents the comparison workflow and reference checks.
+included under `ParaEsti/numerics/` and `ParaEsti/validation/`. For the
+Schwarzschild system with an observer at 8 kpc, the corrected 100 by 100 maps
+have peak PN-truncation residuals of 0.1902 s at 1PN and 5.646 ms at 2PN.
+Independent Schwarzschild quadrature agrees with the numerical shooting
+calculation to within 0.326 microseconds across those maps. The Kerr
+comparison at infinity has a peak residual of 4.002 ms. The peak residuals
+measure PN truncation, while the quadrature comparison measures numerical
+accuracy. The validation README documents the commands and reference checks.
 
 ## Setup
 
