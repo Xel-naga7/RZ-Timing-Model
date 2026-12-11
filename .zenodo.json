@@ -1,0 +1,22 @@
+{
+  "title": "A Numerical Pulsar Timing Model for Testing Supermassive Black Hole Metrics with the Rezzolla-Zhidenko Parametrization",
+  "upload_type": "software",
+  "description": "A numerical pulsar timing model for systems orbiting supermassive black holes, using spherical and axisymmetric Rezzolla-Zhidenko metrics and Fisher-matrix forecasts. The accompanying paper applies the model to Sagittarius A* and to Einstein-Maxwell-dilaton and Einstein-dilaton-Gauss-Bonnet black holes.",
+  "creators": [
+    {
+      "name": "Zhang, Ze"
+    }
+  ],
+  "keywords": [
+    "pulsar timing",
+    "Sgr A*",
+    "Rezzolla-Zhidenko parametrization",
+    "black hole metrics",
+    "strong-field gravity",
+    "Einstein-Maxwell-dilaton gravity",
+    "Einstein-dilaton-Gauss-Bonnet gravity"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "v1.0.0"
+}

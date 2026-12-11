@@ -1,9 +1,9 @@
-# RZ Timing Model
+# A Numerical Pulsar Timing Model for Testing Supermassive Black Hole Metrics with the Rezzolla-Zhidenko Parametrization
 
-This repository contains the code accompanying the paper's timing model in
-the Rezzolla-Zhidenko (RZ) metric. It computes pulse time-of-arrival (TOA)
-predictions for compact-object binaries and uses the resulting timing signals
-for parameter estimation.
+This repository contains a numerical pulsar timing model for systems orbiting
+supermassive black holes. The model uses the Rezzolla-Zhidenko (RZ)
+parametrization to compute pulse time-of-arrival (TOA) predictions and perform
+parameter estimation.
 
 ## Model
 
@@ -44,6 +44,11 @@ calculation to within 0.326 microseconds across those maps. The Kerr
 comparison at infinity has a peak residual of 4.002 ms. The peak residuals
 measure PN truncation, while the quadrature comparison measures numerical
 accuracy. The validation README documents the commands and reference checks.
+
+## Requirements
+
+Python 3.12 or later is required. The package versions used for the calculations
+are pinned in `requirements.txt`.
 
 ## Setup
 
@@ -87,6 +92,26 @@ python check_timing_residuals.py
 Numerical light-propagation validation commands are documented in
 `ParaEsti/validation/README.md`.
 
-Generated data, plots, interpreter caches, archived experiments, and
-HPC-specific test scripts are excluded from the repository. The unreferenced
-`spin06` text tables from the source folders are also omitted.
+## Citation
+
+Please cite the software release when using the code, and cite the associated
+paper when referring to its scientific methods or results.
+
+```bibtex
+@misc{Code_Repo_2026,
+  author       = {Zhang, Ze},
+  title        = {A Numerical Pulsar Timing Model for Testing Supermassive Black Hole Metrics with the Rezzolla-Zhidenko Parametrization},
+  year         = {2026},
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.XXXXXXX},
+  url          = {https://github.com/Xel-naga7/RZ-Timing-Model}
+}
+
+@unpublished{Zhang2026RZTiming,
+  author       = {Zhang, Ze and Shao, Lijing and Hu, Zexin and Yu, Jiang-Chuan},
+  title        = {{Testing the black hole metric of Sgr A* with pulsar timing: a Rezzolla-Zhidenko timing model}},
+  year         = {2026},
+  note         = {Manuscript in preparation}
+}
+```
