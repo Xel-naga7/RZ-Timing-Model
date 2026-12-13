@@ -20,8 +20,8 @@ orbital, timing, and RZ-metric parameters.
 
 ## Repository layout
 
-- `ParaEsti/` contains the main parameter-estimation sweeps and timing
-  validation scripts for the generic RZ model.
+- `ParaEsti/` contains the generic RZ timing model, parameter-estimation
+  sweeps, and numerical checks.
 - `EMd/` contains the companion EMd model runs.
 - `edgb/` contains the companion EDGB model runs, including light-propagation
   routines.
@@ -33,17 +33,23 @@ In `ParaEsti/`, the main timing implementation is in
 transformations are in `numerics/`, and the RZ parameter containers are in
 `utils/params.py`.
 
-## Null-geodesic validation
+`ParaEsti/` also includes numerical photon propagation as an extension of the
+analytic delay model. The null-geodesic integrators in `numerics/` handle
+spherical and axisymmetric metrics, while `shooting.py` solves for a ray that
+reaches the observer. Numerical timing wrappers in `models/` connect these
+integrators to the TOA spline interface. The `validation/` modules compare
+numerical delays with PN expressions and independent reference calculations.
+The standard parameter-estimation drivers continue to use analytic delays.
 
-Numerical null-geodesic light propagation and finite-observer delay checks are
-included under `ParaEsti/numerics/` and `ParaEsti/validation/`. For the
-Schwarzschild system with an observer at 8 kpc, the corrected 100 by 100 maps
-have peak PN-truncation residuals of 0.1902 s at 1PN and 5.646 ms at 2PN.
-Independent Schwarzschild quadrature agrees with the numerical shooting
-calculation to within 0.326 microseconds across those maps. The Kerr
-comparison at infinity has a peak residual of 4.002 ms. The peak residuals
-measure PN truncation, while the quadrature comparison measures numerical
-accuracy. The validation README documents the commands and reference checks.
+Run a finite-observer delay comparison from `ParaEsti/` with:
+
+```bash
+python -m validation.compare_light_delays --pn-order 1
+```
+
+See `ParaEsti/validation/README.md` for plotting, reference checks, and
+additional diagnostics. The `ParaEsti/numerics/README.md` documents the
+integrator modules.
 
 ## Requirements
 
@@ -88,9 +94,6 @@ cd ParaEsti
 python check_invariant_drift.py
 python check_timing_residuals.py
 ```
-
-Numerical light-propagation validation commands are documented in
-`ParaEsti/validation/README.md`.
 
 ## Citation
 
